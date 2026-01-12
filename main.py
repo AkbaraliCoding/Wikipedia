@@ -4,7 +4,7 @@ import wikipedia
 import asyncio
 
 # Bot tokeningizni shu yerga yozing
-TOKEN = "8466497451:AAESi6OdfnARmvvsCELM97LfEWrkSp_qdxo"
+TOKEN = ""
 
 wikipedia.set_lang("uz")
 
